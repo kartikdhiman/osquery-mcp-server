@@ -1,3 +1,14 @@
 spring:
   application:
     name: osquery-mcp-server
+  ai:
+    mcp:
+      server:
+        name: osquery-mcp-server
+        version: 1.0.0
+        type: sync
+        capabilities:
+          tool: true
+          resource: true
+          prompt: true
+          completion: true
